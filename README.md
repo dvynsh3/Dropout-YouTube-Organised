@@ -1,6 +1,8 @@
 # Dropout YouTube Organised
 
-> Dropout fans who watch through the channel's YouTube membership can browse the shows by show and season, track what they have watched and pick something at random, without digging through YouTube's flat playlist list.
+> Dropout fans who watch through the channel's YouTube membership can browse the playlists by show and season, track what they have watched and pick something at random, without digging through YouTube's flat playlist list.
+> 
+> Now with the "Random Episode" button, just roll the dice and have an entirely random episode play from your selected pool of series across all the videos on the Dropout YouTube channel.
 
 [![Licence: GPL-3.0-or-later](https://img.shields.io/badge/licence-GPL--3.0--or--later-blue)](LICENSE)
 [![Live demo](https://img.shields.io/badge/live-demo-brightgreen)](https://dvynsh3.github.io/Dropout-YouTube-Organised)
@@ -35,7 +37,7 @@ Screenshots are from the author's own library. The "New Season" and "New Episode
 1. Open the [live site](https://dvynsh3.github.io/Dropout-YouTube-Organised).
 2. In [Google Cloud Console](https://console.cloud.google.com/apis/library/youtube.googleapis.com), enable **YouTube Data API v3**, then [create an API key](https://console.cloud.google.com/apis/credentials).
 3. Paste the key into the setup box and choose **Save & load shows**.
-4. Expected result: the show grid fills in with your channel's playlists matched to shows. Click a show, pick a season, click an episode to watch it on YouTube.
+4. Expected result: the show grid fills in with Dropout's playlists matched to shows. Click a show, pick a season, click an episode to watch it on YouTube.
 
 Recommended: restrict the key to the YouTube Data API v3 and to the HTTP referrer `https://dvynsh3.github.io/*`. To run locally, open `index.html` in a browser.
 
@@ -73,7 +75,7 @@ Recommended: restrict the key to the YouTube Data API v3 and to the HTTP referre
 No usage numbers collected yet.
 
 ## Version history
-Latest: **v1.0.7** (2026-11-27). Full detail in [CHANGELOG.md](CHANGELOG.md) and [Releases](../../releases).
+Latest: **v1.0.7** (2026-12-03). Full detail in [CHANGELOG.md](CHANGELOG.md) and [Releases](../../releases).
 
 | Version | Date | What changed for the user |
 |---|---|---|
