@@ -6,6 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Rel
 
 Dates are IST. From v18 the project is licensed under GPL-3.0-or-later.
 
+## [v1.0.7] - 2026-12-03
+### Added
+- **Installable app (PWA).** Added a web app manifest, icons (192, 512 and a maskable 512 made from the "D" logo) and a small service worker, so the page can be installed from the browser and opens in its own window. The app files are saved for offline opening; they are fetched fresh whenever you are online, so new versions appear without clearing anything. YouTube API requests and thumbnails are never cached by the service worker.
+- Browsing offline shows only what the app already saved in the last 6 hours; nothing new can load without a connection.
+
 ## [v1.0.6] - 2026-11-27
 ### Fixed
 - **Random pick was very slow on huge playlists** (v1.0.4/v1.0.5). Picking the number was never the cost: YouTube only hands out a playlist in pages of 50, so the app downloaded every page one after another (a 1,400-video playlist took 28 requests), then looked up every video's length in another 28 requests, before choosing one episode. Large playlists (over 100 videos) that are not already saved now work like this: pick a random item number, jump straight to the 50-item page that holds it (1 request), choose an eligible episode from that page, and, only when "Random start point" is on, look up that one video's length (1 request). If YouTube ever rejects the jump, it falls back to walking the pages up to the one needed. Measured against a mock API with a 1,400-item playlist: 1 page request plus 1 length request per pick, down from about 56 requests.
